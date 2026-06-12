@@ -1,0 +1,22 @@
+                                        Scenario 1 of the Fixed Income/Payments                                         
+
+  Obs     NAME   SCHOOL    LOAN  INTEREST_RATE  BEGINNING_YEAR  SCHOOL_YEARS  SALARY  PAYMENT             TIME  MONTHLY_INTEREST  YEAR
+    1  Hank     ParkU     45000          0.059            2012             4   70000      850  -374.9813997542      0.0049166667  1984
+    2  Sarah    BlueMtn   40000          0.058            2014             4   85000      900  -701.8250762028      0.0048333333  1959
+    3  Steve    Vassar   204000           0.06            2012             5   80000     1200  -812.7394054241             0.005  1949
+    4  Chris    Trinity  180000          0.055            2010             4   90000      925  -512.1531539728      0.0045833333  1971
+    5  Emily    Amherst  120000          0.058            2014             4   75000      950   -86.2418330441      0.0048333333  2010
+    6  Jessica  Berea      6000           0.05            2013             5   65000      800  -283.0564323623      0.0041666667  1994
+    7  Mark     Rust      38000         0.0575            2011             4   60000      850   -425.268718921      0.0047916667  1979
+
+                                        Scenario 2 of Increasing Salary/Payments                                        
+
+  Obs     NAME   SCHOOL    LOAN  INTEREST_RATE  BEGINNING_YEAR  SCHOOL_YEARS  SALARY  PAYMENT             TIME  MONTHLY_INTEREST  YEAR
+    1  Hank     ParkU     45000          0.059            2012             4   70000      850  -374.9813997542      0.0049166667  1984
+    2  Sarah    BlueMtn   40000          0.058            2014             4   85000      900  -701.8250762028      0.0048333333  1959
+    3  Steve    Vassar   204000           0.06            2012             5   82400     1236  -396.8666627042             0.005  1983
+    4  Chris    Trinity  180000          0.055            2010             4   90000      925  -512.1531539728      0.0045833333  1971
+    5  Emily    Amherst  120000          0.058            2014             4   75000      950   -86.2418330441      0.0048333333  2010
+    6  Jessica  Berea      6000           0.05            2013             5   65000      800  -283.0564323623      0.0041666667  1994
+    7  Mark     Rust      38000         0.0575            2011             4   60000      850   -425.268718921      0.0047916667  1979
+

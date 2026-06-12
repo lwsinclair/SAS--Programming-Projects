@@ -1,0 +1,15 @@
+                                                          Joe                                                           
+
+  Obs      YEARS_16      YEARS_18      CAR_ACCOUNT   COLLEGE_ACCOUNT  CAR_NEWS  COLLEGE_NEWS
+    1  2.7570157426  4.7556468172  2317.0890850702  64121.5227141504  Bad News  Bad News
+
+                                                         Mitch                                                          
+
+  Obs       YEARS_16      YEARS_18     CAR_ACCOUNT   COLLEGE_ACCOUNT  CAR_NEWS  COLLEGE_NEWS
+    1  -0.4052019165  1.5934291581  355.4461563297  28654.2791285935  Bad News  Bad News
+
+                                                         Scott                                                          
+
+  Obs       YEARS_16       YEARS_18       CAR_ACCOUNT   COLLEGE_ACCOUNT  CAR_NEWS  COLLEGE_NEWS
+    1  -3.5455167693  -1.5441478439  -1474.7556522438  -3407.7996799988  Bad News  Bad News
+

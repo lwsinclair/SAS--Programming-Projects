@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T04:33:33.318834+00:00",
+  "_captured_run_id": "r_019eba1b056d7be3902e51ad92ddc28f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: Output dataset summarystats has 9 observations and 5 variables.",
+    "NOTE: FORMAT smk defined (2 ranges).",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

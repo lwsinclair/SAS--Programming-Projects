@@ -1,0 +1,59 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA babies
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote babies (20 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset summarystats has 9 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=summarystats
+
+NOTE: PROC PRINT completed: 9 observations printed, 5 variables
+NOTE: PROC TRANSPOSE data=summarystats
+
+NOTE: Created 2 rows.
+NOTE: Output written to /tmp/work/work/cb14644a-5eaa-4f77-bf7d-68eb4d51d84d/summarystats2.avro.
+NOTE: PROC PRINT data=summarystats2
+
+NOTE: PROC PRINT completed: 2 observations printed, 5 variables
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT smk defined (2 ranges).
+NOTE: DATA summarystats3
+
+
+NOTE: Read 2 rows from summarystats2.
+NOTE: Wrote summarystats3 (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=summarystats3
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables
+NOTE: PROC REG data=babies
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: Output dataset reg_results written.
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: PROC SORT data=reg_results
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 20 rows from reg_results.
+NOTE: Wrote reg_results (20 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=reg_results
+
+NOTE: PROC PRINT completed: 10 observations printed, 9 variables

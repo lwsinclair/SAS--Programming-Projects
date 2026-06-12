@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_lab1_planning_future",
+  "source_file": "Lab 1-Planning your Child's Future/sas",
+  "source_blob_sha": "f8afe96a1396ab1a5f2059eb1b262cf111098f5b",
+  "source_commit": "488a6d8f5fd0fa9272c7f00c063fdd9650baeb7f",
+  "tier": "real_data",
+  "notes": "Lab 1: financial planning using yrdif/mdy date functions, compound interest calc, 3 students; no external data"
+}

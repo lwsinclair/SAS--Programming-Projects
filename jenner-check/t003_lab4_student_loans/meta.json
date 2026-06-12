@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_lab4_student_loans",
+  "source_file": "Lab 4-Paying Off Student Loans/sas",
+  "source_blob_sha": "61f5fba8a86b28773597d2f4d8b0eb0efd305c18",
+  "source_commit": "488a6d8f5fd0fa9272c7f00c063fdd9650baeb7f",
+  "tier": "real_data",
+  "notes": "Lab 4: DO UNTIL loop simulates loan payoff months for 7 students; two scenarios (fixed vs. increasing payment); DATALINES embedded"
+}

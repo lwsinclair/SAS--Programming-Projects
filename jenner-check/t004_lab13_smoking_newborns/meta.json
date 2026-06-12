@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_lab13_smoking_newborns",
+  "source_file": "Lab 13-Effect of Smoking on Newborns/sas",
+  "source_blob_sha": "5a629d7a2c644f054db0a6f57a7c8bceaf451d96",
+  "source_commit": "488a6d8f5fd0fa9272c7f00c063fdd9650baeb7f",
+  "tier": "real_data",
+  "notes": "Lab 13: PROC IMPORT, PROC MEANS by smoke class, PROC TRANSPOSE, PROC FORMAT, PROC REG multi-predictor model; mock babies.txt with 20 rows sampled from the original childs/birth dataset schema"
+}
